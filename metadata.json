@@ -1,0 +1,6 @@
+{
+  "name": "Dakar Bar Mežica",
+  "description": "Sodobna spletna stran za priljubljen Dakar Bar v Mežici s cenikom, pregledom dogodkov, interaktivnim sistemom za rezervacije in virtualnim pomočnikom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

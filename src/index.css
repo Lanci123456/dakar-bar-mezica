@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* "Elegant Dark" signature color palette */
+  --color-stone-950: #0f0f0f; /* Deepest black background */
+  --color-stone-900: #141414; /* Standard card background (from design specifications) */
+  --color-stone-850: rgba(255, 255, 255, 0.06); /* High-end subtle white/5 boundary separator */
+  --color-stone-800: rgba(255, 255, 255, 0.1);  /* Interactive outlines & borders */
+  --color-stone-700: #222222; /* Mid-ground dark elements */
+
+  --color-amber-500: #e07a1b; /* Signature "Okusi Mežice" premium orange */
+  --color-amber-400: #f28d2d; /* Lighter vivid orange accent for emphasis */
+  --color-amber-600: #c66710; /* Elegant dark rust orange for clicks/hover states */
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #f3f4f6; /* Gray-100 high-end readability contrast */
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+/* Custom premium scrollbar setup */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(224, 122, 27, 0.3);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e07a1b;
+}
+
